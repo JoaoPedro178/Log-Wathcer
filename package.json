@@ -1,0 +1,16 @@
+{
+  "name": "log_watcher",
+  "version": "1.0.0",
+  "description": "Sistema de Monitoramento de Logs",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "winston": "^3.19.0"
+  }
+}
